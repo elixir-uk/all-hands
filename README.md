@@ -52,6 +52,17 @@ Small fixes can go straight into `_data/posters/2026.yml`. Never commit the CSV 
 - Preview the now-and-next bar with `/2026/live/?now=2026-11-25T10:30`.
 - Add `slides:` links after the event to turn `/2026/` into the archive.
 
+## Past years
+
+2024 and 2025 are archives: a data file, the programme and speakers pages, and posters where we have them
+(`_data/posters/2025.yml`). They have no registration, logistics, interactive or live pages – the menu links
+only to the pages a year has, and the footer links every year. 2025 comes from the 2025 Google Site;
+2024 from the elixiruknode.org event page and meeting report.
+
+The ELIXIR-UK website reads each year's speakers from here: when an event's Programme link points to
+`/2025/` (for example), everyone who speaks or chairs a session is linked to the event on their profile.
+Keep `id:` the same as the person's address on elixiruknode.org where they have one.
+
 ## Each year
 
 1. Copy `_data/2026.yml` to `_data/2027.yml` and update it.

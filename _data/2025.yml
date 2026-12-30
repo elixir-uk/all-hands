@@ -1,0 +1,297 @@
+# ELIXIR-UK All Hands 2025 – archive. Programme and posters from the 2025 Google Site
+# (sites.google.com/elixiruknode.org/all-hands); figures and committee from elixiruknode.org.
+# REMEMBER: this repo is public.
+
+title: ELIXIR-UK All Hands 2025
+strapline: Two days in Exeter on AI, FAIR data and the future of UK research infrastructure.
+dates: 23–24 October 2025
+city: Exeter
+funding: This event was funded by the Biotechnology and Biological Sciences Research Council (BBSRC) under grant BB/C001384/1.
+
+registration:
+  url: ""
+  deadline: ""
+  closed_message: ""
+
+stats:
+  - { figure: "70+", of: "", label: participants }
+  - { figure: "31",  of: "", label: organisations }
+  - { figure: "27",  of: "", label: posters }
+
+show_intro: true
+intro:
+  - heading: What the meeting covered
+    body: >-
+      Day one looked at what the Node had achieved and who had joined it, then at funding and
+      sustainability, with speakers from BBSRC, MRC and BioFAIR. Day two was about AI in practice:
+      a live panel, then a World Café dedicated to AI.
+  - heading: Hosts
+    body: >-
+      The University of Exeter hosted the meeting at Sandy Park. David Studholme, Jamie Harrison and
+      Craig Willis introduced research and innovation across the South West.
+  - heading: Reports
+    body: >-
+      [Read the meeting report](https://elixiruknode.org/news/2025/elixir-uk-all-hands-2025-ai-data-and-community-at-the-university-of-exeter/)
+      and the [summary of the AI panel and World Café](https://doi.org/10.5281/zenodo.17817519).
+
+committees:
+  - name: Organising committee
+    members:
+      - { name: Craig Willis,           org: University of Exeter }
+      - { name: David Studholme,        org: University of Exeter }
+      - { name: Eva Caamaño Gutiérrez,  org: University of Liverpool }
+      - { name: Felix Shaw,             org: Earlham Institute }
+      - { name: Jamie Harrison,         org: University of Exeter }
+      - { name: Munazah Andrabi,        org: University of Manchester }
+      - { name: Robert Andrews,         org: Cardiff University }
+      - { name: Wendi Bacon,            org: HDR UK }
+      - { name: Xènia Pérez Sitjà,      org: Earlham Institute }
+
+illustrations:
+  hero: ""
+  logistics: ""
+  funder_logo: https://elixiruknode.org/wp-content/uploads/2025/08/logo-bbsrc-negative.svg
+  photo: /assets/img/photos/2025-group.webp
+  photo_alt: Group photo of participants at the ELIXIR-UK All Hands 2025 in Exeter
+  photo_caption: The ELIXIR-UK All Hands 2025 at Sandy Park, Exeter
+
+venue:
+  name: Sandy Park Conference & Banqueting Centre
+  address: Sandy Park Way, Exeter EX2 7NN
+  map: ""
+
+live:
+  email: contact@elixiruknode.org
+
+speakers:
+  - { id: ariadna-miquel-clopes, name: Ariadna Miquel-Clopes, org: Earlham Institute,                      photo: "", bio: "" }
+  - { id: carla-greco,           name: Carla Greco,           org: Basecamp Research,                      photo: "", bio: "" }
+  - { id: carole-goble,          name: Carole Goble,          org: University of Manchester,               photo: "", bio: "" }
+  - { id: craig-willis,          name: Craig Willis,          org: University of Exeter,                   photo: "", bio: "" }
+  - { id: david-studholme,       name: David Studholme,       org: University of Exeter,                   photo: "", bio: "" }
+  - { id: dipali-singh,          name: Dipali Singh,          org: Quadram Institute and AIBIO-UK,         photo: "", bio: "" }
+  - { id: eva-caamano-gutierrez, name: Eva Caamaño Gutiérrez, org: University of Liverpool,                photo: "", bio: "" }
+  - { id: gavin-farrell,         name: Gavin Farrell,         org: University of Padova and University of Limerick, photo: "", bio: "" }
+  - { id: hugh-gifford,          name: Hugh Gifford,          org: University of Exeter,                   photo: "", bio: "" }
+  - { id: jamie-harrison,        name: Jamie Harrison,        org: University of Exeter,                   photo: "", bio: "" }
+  - { id: kate-bailey,           name: Kate Bailey,           org: University of Exeter,                   photo: "", bio: "" }
+  - { id: katie-finch,           name: Katie Finch,           org: University of Exeter,                   photo: "", bio: "" }
+  - { id: manuel-lera-ramirez,   name: Manuel Lera Ramirez,   org: University College London,              photo: "", bio: "" }
+  - { id: marisa-loach,          name: Marisa Loach,          org: The Open University,                    photo: "", bio: "" }
+  - { id: mohab-helmy,           name: Mohab Helmy,           org: University of Cambridge,                photo: "", bio: "" }
+  - { id: munazah-andrabi,       name: Munazah Andrabi,       org: University of Manchester,               photo: "", bio: "" }
+  - { id: neil-hall,             name: Neil Hall,             org: Earlham Institute,                      photo: "", bio: "" }
+  - { id: nishadi-de-silva,      name: Nishadi De Silva,      org: Earlham Institute – BioFAIR,            photo: "", bio: "" }
+  - { id: peter-harrison,        name: Peter Harrison,        org: HDR UK,                                 photo: "", bio: "" }
+  - { id: richard-brown,         name: Richard Brown,         org: BBSRC,                                  photo: "", bio: "" }
+  - { id: richard-stark,         name: Richard Stark,         org: University of Warwick,                  photo: "", bio: "" }
+  - { id: robert-andrews,        name: Robert Andrews,        org: Cardiff University,                     photo: "", bio: "" }
+  - { id: sam-rowley,            name: Sam Rowley,            org: MRC,                                    photo: "", bio: "" }
+  - { id: sandra-ng,             name: Sandra Ng,             org: Queen Mary University of London,        photo: "", bio: "" }
+  - { id: tim-beck,              name: Tim Beck,              org: University of Nottingham,               photo: "", bio: "" }
+  - { id: xenia-perez-sitja,     name: Xènia Pérez Sitjà,     org: Earlham Institute,                      photo: "", bio: "" }
+
+days:
+  - date: "2025-10-23"
+    sessions:
+      - start: "09:30"
+        end: "10:00"
+        kind: break
+        title: Registration
+        note: Tea, coffee and snacks
+
+      - start: "10:00"
+        end: "11:15"
+        kind: session
+        number: 1
+        title: Welcome and introduction
+        format: Talks
+        description: >-
+          Our Heads of Node reflected on where ELIXIR-UK has come from and where it is heading,
+          followed by our hosts, who put research and innovation in Exeter in the spotlight.
+        people:
+          - { ids: [carole-goble, neil-hall], topic: A year in review and a glimpse into the future with our Heads of Node }
+          - { ids: [david-studholme, jamie-harrison], topic: An introduction from our hosts }
+          - { id: kate-bailey, topic: "The Ethical Data Initiative – putting values at the heart of data" }
+          - { ids: [craig-willis, katie-finch], topic: Showcasing the work of the Data Analytics team at Exeter }
+        slides: ""
+
+      - start: "11:15"
+        end: "11:45"
+        kind: break
+        title: Coffee break and group photo
+        highlight: Group photo
+
+      - start: "11:45"
+        end: "13:00"
+        kind: session
+        number: 2
+        title: ELIXIR-UK success and future
+        format: Lightning talks
+        description: >-
+          Achievements and new voices – from hackathon success stories and new members to services
+          and community initiatives.
+        people:
+          - { id: xenia-perez-sitja, topic: Introducing the session and the scope of our new Flexible Fund }
+          - { id: tim-beck, topic: "Joint ELIXIR-UK HDR UK Hackathon – a success story. What's next?" }
+          - { id: sandra-ng, topic: "New member spotlight: Queen Mary University of London" }
+          - { id: richard-stark, topic: "New member spotlight: University of Warwick" }
+          - { id: peter-harrison, topic: "New service spotlight: Health Data Research Gateway" }
+          - { name: Eight BioFAIR Fellows, org: BioFAIR Fellowship programme, topic: "BioFAIR Fellows: introducing the programme and what lies ahead" }
+          - { id: eva-caamano-gutierrez, topic: "BIOMEDASA, an MRC Biomedical Data Science Leadership Award" }
+          - { id: marisa-loach, topic: Engaging with ELIXIR as an early career researcher }
+        slides: ""
+
+      - start: "13:00"
+        end: "14:00"
+        kind: break
+        title: Lunch
+
+      - start: "14:00"
+        end: "15:30"
+        kind: session
+        number: 3
+        title: "Funding futures: policy, priorities and opportunities"
+        format: Talks and round table
+        description: >-
+          A practical look at the changing funding environment: the future funding focus of BBSRC and
+          MRC, how BioFAIR is opening opportunities, and a round table with the audience.
+        people:
+          - { id: robert-andrews, topic: Introducing the session }
+          - { id: richard-brown, topic: Future funding priorities from BBSRC }
+          - { id: sam-rowley, topic: Future funding priorities from MRC }
+          - { id: nishadi-de-silva, topic: "BioFAIR: Pathfinder projects and future outlook" }
+        slides: ""
+
+      - start: "15:30"
+        end: "15:45"
+        kind: break
+        title: Coffee break
+
+      - start: "15:45"
+        end: "17:00"
+        kind: session
+        number: 4
+        title: World Café – conversations with the community to shape ELIXIR-UK
+        format: World Café
+        description: >-
+          Small rotating discussions to share experiences, surface challenges and spark new ideas.
+          Each participant chose up to three topics.
+        people:
+          - { id: ariadna-miquel-clopes, topic: Introducing the session }
+        topics:
+          - FAIR data management and stewardship
+          - Training and capacity building
+          - Sensitive data and human data communities
+          - EOSC and international alignment
+          - Emerging and missing communities
+          - Sustaining resources, talent and infrastructures
+          - Why are people not engaging? Help us improve
+        slides: ""
+
+      - start: "17:00"
+        end: "17:05"
+        kind: session
+        title: Early career researcher spotlight
+        description: >-
+          Early career researchers pitched their projects to get feedback, advice and support.
+        people:
+          - { id: manuel-lera-ramirez, role: Poster 01 }
+          - { id: hugh-gifford, role: Poster 02 }
+        slides: ""
+
+      - start: "17:05"
+        end: "19:00"
+        kind: session
+        number: 5
+        title: Poster presentations
+        format: Poster session
+        description: 27 posters from across the community. The bar opened.
+        links:
+          - label: All poster abstracts
+            url: /2025/posters/
+            quiet: true
+        slides: ""
+
+      - start: "19:00"
+        end: ""
+        kind: social
+        title: Dinner
+
+  - date: "2025-10-24"
+    sessions:
+      - start: "09:00"
+        end: "09:30"
+        kind: break
+        title: Arrival
+        note: Tea, coffee and snacks
+
+      - start: "09:30"
+        end: "10:45"
+        kind: session
+        number: 6
+        title: "Live conversation – AI in practice: reality, assumptions and reflections"
+        format: Live panel
+        description: >-
+          A conversational session to make AI approachable and relevant. First, attendees anonymously
+          shared their doubts, frustrations and unexpected encounters with AI, and the panel responded
+          with their own stories. Then a "fact or fiction" round tested common claims about AI in the
+          life sciences. Sponsored by Basecamp Research.
+        chair: { id: jamie-harrison }
+        people:
+          - { id: gavin-farrell }
+          - { id: carla-greco }
+          - { id: mohab-helmy }
+          - { id: dipali-singh }
+        links:
+          - label: Summary of the AI sessions
+            url: https://doi.org/10.5281/zenodo.17817519
+        slides: ""
+
+      - start: "10:45"
+        end: "11:15"
+        kind: break
+        title: Coffee break
+
+      - start: "11:15"
+        end: "12:45"
+        kind: session
+        number: 7
+        title: World Café – shaping the future direction of AI in ELIXIR-UK
+        format: World Café
+        description: >-
+          Rotating small-group discussions on AI in research and beyond, covering both technical and
+          everyday aspects, to inform a future ELIXIR-UK strategy on AI.
+        people:
+          - { id: munazah-andrabi, topic: Introducing the session }
+        topics:
+          - Bias in AI models
+          - How will careers change in the next ten years, and how can we prepare?
+          - Which skills are needed for AI in research?
+          - Data access and how models are built
+          - Ensuring AI-generated content is properly referenced
+          - Using AI to increase productivity
+        links:
+          - label: Summary of the AI sessions
+            url: https://doi.org/10.5281/zenodo.17817519
+        slides: ""
+
+      - start: "12:45"
+        end: "13:00"
+        kind: session
+        title: Closing remarks
+        people:
+          - { id: carole-goble }
+          - { id: neil-hall }
+        slides: ""
+
+      - start: "13:00"
+        end: "14:00"
+        kind: break
+        title: Lunch
+
+      - start: "14:00"
+        end: "18:00"
+        kind: colocated
+        title: Scientific and Industry Advisory Board meeting
+        note: Only for SIAB members and the Management Committee

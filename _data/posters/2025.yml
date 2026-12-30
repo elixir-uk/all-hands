@@ -1,0 +1,329 @@
+# From the All Hands 2025 Google Site posters page (sites.google.com/elixiruknode.org/all-hands).
+# url: link to the PDF or Zenodo record, if any.
+- number: '01'
+  title: 'OpenCloning: an Open Source web application for DNA engineering that supports automation and integration with research software'
+  presenter: Manuel Lera Ramirez
+  authors: 'Manuel Lera Ramirez, Jürg Bähler
+
+    University College London'
+  abstract: 'OpenCloning is an Open-Source web application to plan and document DNA engineering. It allows researchers to design a DNA engineering workflow through an intuitive web interface or programmatically, and provides a standardised data model to represent DNA engineering workflows. Researchers can:Import plasmid sequences from repositories like AddGene and genome sequences from NCBI using gene names or genome coordinates.
+
+
+    Plan cloning and design primers using common techniques (Gibson, golden gate, Gateway, etc.).
+
+
+    Plan strain and cell line engineering via CRISPR and homologous recombination, which is not supported by commercial software.
+
+
+    Automate repetitive cloning and primer design using templates, web forms or scripts.
+
+
+    Archive the entire DNA engineering workflow as a json file.
+
+
+    Unlike commercial alternatives, OpenCloning uses the first ever Open Data Model to represent DNA engineering workflows, and supports integration with research software. For instance, we already have a working integration with an Electronic Lab Notebook (eLabFTW).You can access OpenCloning for free online or run your own instance locally. Try it at https://opencloning.org/
+
+
+    **Call to action**
+
+
+    DNA engineering underpins a lot of biological research (basic and applied), innovation, and biomanufacturing, The UK government has recognised its importance by naming Engineering Biology one of its five critical technologies and pledging £2 billion over ten years to develop the field.
+
+
+    Despite hundreds of constructs being made every day, workflows are still captured in spreadsheets or unstructured systems, losing provenance and preventing automation and systematization. The engineering biology community is literally calling for standards (see this white paper), so it is a perfect moment for ELIXIR to step in.
+
+
+    The demand is there: I am working with two biofoundries and a biotech company in the UK, academics in several places in the EU, and with an ELN company to implement OpenCloning in different contexts. This growing demand for systematization has not yet been captured by ELIXIR. With targeted UKRI funding we could run pilots and embed these standards across UK labs, positioning the UK as a global leader in FAIR, interoperable DNA engineering data.'
+  url: ''
+- number: '02'
+  title: 'Growing grass-roots networks to improve code, connection, and collaboration: Bioinform@Exe as a case study'
+  presenter: Hugh Gifford
+  authors: 'Hugh Gifford, Theresa Wacker, Ali Hudson, Jamie Harrison, Juan Jines, Graham Thomas, Rebekah White, Luis Manuel Bolanos Avellaneda, Rhys Farrer, David Studholme
+
+    University of Exeter'
+  abstract: 'Bioinformatics and computational biology are core practices of research across the life sciences, and Universities are rapidly developing resources and departments to facilitate and harness these powers. However, individual researchers come from a range of backgrounds and operate in a diverse array of projects and laboratories. We hypothesised that a cross-university network of life sciences researchers working with bioinformatics could be of benefit. Therefore, we surveyed members of the University of Exeter and identified 115 individuals from all career stages across three separate campuses in Devon & Cornwall in 2022-2023. The primary question of how a cross-university bioinformatics network could help researchers was through enabling bioinformatics problem-solving in a friendly environment (76.5%), providing opportunities for collaboration and cross-pollination of ideas (75.7%), and providing basic bioinformatics training for researchers doing “a bit of bioinformatics” (73.0%).
+    As a result, we founded Bioinform@Exe. In our first year, we received £2000 in internal funding to launch the network with a single day event featuring internal and external speakers. In the second year, we launched fortnightly networking sessions and tutorials. In our third year, we instituted Lunch and Learn sessions and a Careers in Bioinformatics series. Now in its fourth year, Bioinform@Exe seeks to transition into a long-term sustainable venture, with more effective and efficient collaboration for academics within the UoE and beyond, including through partnerships with local and national organisations. We are open to connections and collaborations and hope we can learn and demonstrate how to support researchers in these emerging fields.
+
+
+    **Call to action**
+
+
+    Virtual networks such as ELIXIR-UK offer inclusive and world-quality training and mentorship
+
+
+    Local networks are critical for effective in-person and individualised development and support
+
+
+    Help me discover how to build stronger grass-roots networks with advice on what worked, what could be improved, funding opportunities, and construction of community practice and architecture blueprints, so we can better synergise across the spectrum of virtual and local activities.'
+  url: ''
+- number: '03'
+  title: 'UK Human Functional Genomics Initiative: Data Coordination Centre'
+  presenter: Dorothea Seiler Vellame
+  authors: 'Dorothea Seiler Vellame, Craig Willis, Paul Kainth, Starr Young, Jonathan Mill
+
+    FGx Coordination Hub, Data Coordination Centre, ResearchSoftware and Analytics Group, Complex Disease Epigenomics Group, University of Exeter'
+  abstract: The UK Human Functional Genomics Initiative (FGx) serves as a hub of support for trainees and professionals within the UK’s functional genomics space. It is a network of academics, clinicians and industry partners structured into thematic research clusters that will together produce an abundance of omics, imaging and clinical data. To coordinate this data and embed core data standards and practices into the wider field of functional genomics, the FGx has established a dedicated Data Coordination Centre (DCC). The DCC is a highly collaborative endeavour. As well as working with FGx research clusters, the DCC will also work with other external partners such as EMBL-EBI, BioFAIR and the UKRI National Mouse Genetics Network. The DCC aims to improve metadata standards, develop research workflows for standardised data cleaning and analysis, improve ease of data linkage, and upskill the community in data stewardship and FAIR. We remain in our infancy and are working to uncover current
+    data standards across FGx clusters and identify common needs across the functional genomics community. We have the opportunity to establish and enact best practice, and welcome thoughts and examples from other aligned data steward efforts.
+  url: ''
+- number: '04'
+  title: 'BioFAIR Pathfinders: Supporting FAIR Journeys Across the UK'
+  presenter: Tony Burdett
+  authors: 'Tony Burdett, Nishadi De Silva, Eva Wan, Gerry Reilly, Tom Paine, Justin Clark-Casey, Edward Clark, Neil Hall, Carole Goble
+
+    Earlham Institute – BioFAIR, The University of Manchester'
+  abstract: 'BioFAIR is a £34M UK government-funded initiative to develop a federated biocommons infrastructure for UK life sciences. Originally conceptualised by ELIXIR UK and launched in 2024, BioFAIR integrates existing services, resources, and knowledge, building on established platforms, best practices, and national expertise. Over the next five years, BioFAIR will drive a shift towards FAIR data practices and open science, enhance coordination across the UK life sciences data landscape, and promote efficient, collaborative research through improved access and reuse of data and workflows.  It also aims to strengthen research data management skills and practices nationwide. BioFAIR''s goals focus on delivery of four core capabilities: a data commons, a method commons, a knowledge centre, and a people hub. Together, these will form the foundation of a "concierge service" designed to help researchers navigate and adopt existing tools, standards, and infrastructure. To shape and test these
+    capabilities, BioFAIR are calling for Pathfinder Projects. These short, targeted projects will bring together research teams, infrastructure providers, and domain experts to tackle specific FAIR challenges in their fields. Pathfinder teams will experiment with applying and adapting existing FAIR tools, standards, and workflows, or trial innovative new approaches where gaps remain. Outputs will include reusable, community-driven solutions that demonstrate practical routes to FAIR implementation, while directly informing the design and priorities of the BioFAIR infrastructure.We invite all researchers, infrastructure teams, and data specialists to engage with BioFAIR and consider contributing to the Pathfinder programme, helping to build a more connected, FAIR-enabled life sciences community across the UK.'
+  url: ''
+- number: '05'
+  title: 'BIOMEDASA: Driving Innovation in Biomedical Data Science Through Collaboration'
+  presenter: Eva Caamaño Gutiérrez
+  authors: 'Eva Caamaño Gutiérrez, Emily Johnson, Anthony Evans, Elisabeth Deja, David Hughes, Andrew Jones, Alasdair Ivens, Christina Birch
+
+    University of Liverpool, University of Edinburgh'
+  abstract: BIOMEDASA is an MRC funded project that champions a collaborative initiative tackling critical challenges in biomedical data science, including skills shortages, lack of diversity, and poor reproducibility. Built around five pillars—Analyse, Inspire, Nurture, Reskill, and Enhance—it evaluates training gaps, inspires young people, strengthens open research practices, supports career transitions, and embeds data scientists within NHS research teams. The project generates practical outputs such as training programmes, outreach resources, and evidence to guide investment and policy. BIOMEDASA directly supports shared ELIXIR-UK priorities in training, skills development, and adoption of FAIR data practices. By embedding data scientists in clinical research, co-creating open training resources, investigating masters' provision and testing models for reskilling and outreach, the project offers insights and outputs that can be scaled across the community.We would like this opportunity
+    to share current findings and start co-designing with the community potential project legacy.
+  url: ''
+- number: '06'
+  title: Challenges associated with managing a large data collection
+  presenter: Tegan Darch
+  authors: 'Tegan Darch, Hadewij Sint, Richard Ostler, Paul Harris
+
+    Rothamsted Research'
+  abstract: In this poster we will discuss some of the issues we face managing a large, on-going data collection from a farm environment. We will outline how we manage the data currently and aim for this to be a conversation starter on the subject.  The North Wyke Farm Platform (NWFP) is a field scale experiment comparing different self-contained livestock and arable farm systems, managed according to different operational philosophies or practices. The NWFP is highly instrumented and monitored to enable detailed environmental and productivity analyses to be done. Additionally, external researchers may use the NWFP as a platform for their own research.The data from the NWFP is a long-term and ongoing collection. It is diverse in terms of the data types being collected and the spatial and temporal resolution, and there are currently over 80 million datapoints. Data is stored in a database (the ‘NWFP portal’) and accessible via an API. Additionally, ad-hoc experiments or data worked-up from
+    the ‘raw’ database values are made accessible via a repository as individual (DOI’d) datasets. Challenges associated with managing the data include providing version-controlled data; ensuring the interoperability of data provided as discrete datasets on the repository with the NWFP portal data; and making it easy for users to determine what data is available for their purposes. As may be expected from a long-term data collection, farm and data collection practices vary, making metadata complex for users. And we face a challenge common to producing any high-quality data collection – researcher engagement!
+  url: ''
+- number: '07'
+  title: A Case Study in FAIRifying Historical Plant Sciences Data
+  presenter: Richard Ostler
+  authors: 'Richard Ostler, Gail Canning, Loreto Pino-Chandia, Kim Hammond-Kosack
+
+    Rothamsted Research'
+  abstract: Decades of plant science research have generated vast volumes of data, much of which predates the adoption of FAIR principles, community standards, and open data practices. These historic datasets often remain siloed on institutional drives, with their potential scientific value underutilised. Unlocking this value requires not only locating and interpreting the data but also assessing whether recovery is worthwhile. Key considerations include the relevance of the original experimental design, including treatments and plant varieties used, the completeness of experiment documentation, the cost of re-running experiments, and the uniqueness of the data in environmental time and space, especially in the context of climate change.This poster presents a case study from Rothamsted Research focused on mobilising plant pathogen datasets for the economically important wheat disease Take-all, caused by the fungal pathogen Gaeumannomyces tritici. We demonstrate how aligning historic data
+    with the ELIXIR-recommended MIAPPE standard enhances its reusability and interoperability. Beyond technical alignment, the project highlights the collaborative value of data recovery for future research data management by bringing together researchers and data stewards. We also show how a data recovery exercise can be exploited as a training opportunity for the next generation of researchers by growing skills in data management, metadata enrichment, and FAIR data practices.Our example shows data recovery is not just a stamp collecting exercise but a strategic investment in research continuity, capacity, and data stewardship through, and how a systematic approach to evaluating and mobilising historical datasets can support future agricultural research and innovation.
+  url: ''
+- number: 08
+  title: 'DDGWizard: Integration of feature calculation resources for analysis and prediction of changes in protein thermostability upon point mutations'
+  presenter: Mingkai Wang
+  authors: 'Mingkai Wang, Khaled Jumah, Qun Shao, Katarzyna Kamieniecka, Yihan Liu, Krzysztof Poterlowicz
+
+    University of Bradford, Tianjin University of Science and Technology'
+  abstract: Thermostability is an important property of proteins and a critical factor for their wide application. Accurate prediction of ∆∆G enables the estimation of the impact of mutations on thermostability in advance. A range of ∆∆G prediction methods based on machine learning has now emerged. However, their prediction performance remains limited due to insufficiently informative training features and little effort has been made to integrate feature calculation resources. Based on this, we integrated 12 computational resources to develop a pipeline capable of automatically calculating 1,547 features. In addition, a feature-enriched DDGWizard dataset was created, including 15,752 ∆∆G data. Furthermore, we performed feature selection and developed an accurate ∆∆G prediction model that achieved an R² of 0.61 in cross-validation. It also outperformed several other representative prediction methods in comparisons with independent datasets. Together, the feature calculation pipeline, DDGWizard
+    dataset, and prediction model constitute the DDGWizard system, freely available for ∆∆G analysis and prediction.
+  url: ''
+- number: 09
+  title: 'Digit-Al Diagnosis: A Systematic Review of Artificial Intelligence Performance in Detecting Hand Fractures'
+  presenter: M El-Nemr
+  authors: 'M El-Nemr, K Riches-Suman, K Poterlowicz, AL Mahajan
+
+    University of Bradford'
+  abstract: 'Background: Interpretation of hand and wrist radiographs is a high-volume task where machine learning (ML) can improve diagnostic accuracy. This systematic review evaluates the evidence on the performance of ML models for detecting hand, wrist, and finger fractures on plain radiographs.Methods: A systematic literature search identified diagnostic accuracy studies published through September 2025. We included studies validating ML models against a reference standard. Data on study design, population, model type, and performance were extracted. Methodological quality and risk of bias were assessed using the Quality Assessment of Diagnostic Accuracy Studies 2 (QUADAS-2) tool.Results: Seventeen retrospective studies met inclusion criteria, evaluating various models, primarily Convolutional Neural Networks (CNNs). The focus ranged from specific bones like the scaphoid to the entire hand/wrist region. Diagnostic performance was generally high but heterogeneous. Reported sensitivities
+    ranged from 72% to 98.7% and specificities from 60% to 96.8%. Area Under the Curve (AUC) values were also strong, typically falling between 0.77 and 0.95. The algorithms focused almost exclusively on fracture detection over classification. Conclusion: ML models demonstrate high accuracy for detecting hand and wrist fractures, showing significant potential as clinical support tools. However, performance variability and the retrospective nature of the evidence base highlight a need for standardization. Future research must prioritize prospective validation in diverse clinical settings to confirm their real-world utility and impact on patient care.'
+  url: ''
+- number: '10'
+  title: Integrated omics approach to psychiatric disorders
+  presenter: Theo Stolz
+  authors: 'Theo Stolz
+
+    University of Bradford'
+  abstract: 'The current standard for prescribing psychotropic medicines is a trial-and-error approach. To improve adherence, the issues of efficacy and adverse drug reactions must be addressed. Personalised medicine through pharmacogenetic testing has the potential to alleviate these issues and subsequently improve adherence.This research aims to develop a database of common psychotropic medications and associated pharmacogenomic information on the Galaxy server. This will be used to develop a machine learning model for the interplay between effect/response to common psychotropic medications and the associated pharmacogenomic data.This research will consist of the following activities:Genomic repositories will be searched for antipsychotic and antidepressant treatment to extract the associated data, metadata, and publication records. This will be reviewed for robustness to verify MIAME and MINISEQE standards are met. A database will be established of data meeting these verification standards
+    and added to the Galaxy server.
+
+
+    Quality control, quality filtering, normalisation, and alignment will be performed to update this database. Individual data analysis will be conducted.
+
+
+    The machine learning model will be developed, using this database to analyse the effect/response interplay with pharmacogenomics to common psychotropic medications. The results of this will be analysed to consider potential applications to psychiatric disease treatment and the role that pharmacogenetic testing can play in this.
+
+
+    This research will utilise existing data to assist in bridging the gap to practical outcomes for personalised medicine. The analysis of both antidepressants and antipsychotics as psychotropic medications included in this research is dependent on existing data.'
+  url: ''
+- number: '11'
+  title: 'Taking stock: a review of the successes and challenges of archiving all data generated at the Francis Crick Institute'
+  presenter: Alice Gibson
+  authors: 'Alice Gibson
+
+    Francis Crick Institute'
+  abstract: This poster will present some of the insights found from the Crick's recent report examining the first year's implementation of our data archiving process. It will touch on workflows, stakeholder management, training formats and insights about data sharing found from checking data availability statements of all works citing Crick generating data.
+  url: ''
+- number: '12'
+  title: Exploiting FAIR interoperability from the ELIXIR –UK IUPHAR/BPS Guide to Pharmacology to an expanding range of ligands, targets, publications and patents
+  presenter: Christopher Southan
+  authors: Christopher Southan
+  abstract: 'The IUPHAR/BPS Guide to Pharmacology (GtoPdb; www.guidetopharmacology.org, PMID: 3789734) is an open-access, expert-curated, FAIR-compliant (Findable, Accessible, Interoperable, Reusable) online database of pharmacological targets and the substances that act on them. Its reputation for quality is recognised by a Hidden REF award and selection as both an ELIXIR-UK and Global Core Biodata Resource. We continue to expand connectivity of our curated entities to external resources in other quality databases.These consequently offer an expanding range of powerful navigation and data mining options across chemical structures, sequences and documents that users may not be aware of but will be outlined here.Of the 12,744 GtoPdb substances 10565 form CIDs that are connected by identity, extensive annotations and similarity neighbours within the vast PubChem system. Useful intersects include 86% BioAssay results, 83% to patent documents, 23% to PDB entries and 82% vendor offerings. Our
+    expanding SID tags retrieve 1995 approved drugs, 393 clinical antibodies, 136 entries to the Guide to Malaria Pharmacology (GtoMPdb), 1477 from Guide to Immunopharmacology (GtoImmuPdb), 561 antibacterials and 355 natural products.For literature connectivity NCBI LinkOut includes 33,093 GtoPdb-indexed PubMed IDs.Of these8,418 are indexed in EPMC. The GtoPdb chemistry-to-target cross-references in UniProt are up to 2,272 sequences including Human (1,647), Rat (323) and Mouse (278). In conclusion GtoPdb provides users with expanding connectivity out to the pharmacology informatics ecosystem. While querying and navigating between ligands, documents and targets is complex the ability to “slice-dice-and-compare” across these key entities is powerful and provides unique insights.'
+  url: ''
+- number: '13'
+  title: 'Café Variome: Advanced Software for Federated Discovery of Data and Samples'
+  presenter: Yunze Wang
+  authors: 'Yunze Wang, Deepthi Vettipuzha Sukumaran, Sai Anuhya Nalagnadla, Spencer Gibson, Risha Jadeja, Umar Riaz, and Anthony J Brookes
+
+    University of Leicester'
+  abstract: To achieve the full potential of data and sample sharing, researchers need to be able to find and request assets that exist way beyond those available locally or in their small collaborating networks. To this end, we have created support for Cafe Variome (www.cafevariome.org) - a flexible, secure, web-based, data discovery platform, which can be installed by any research team or network. Hosting options are also available. International adopter communities have used the system for finding metadata, data, samples, patients, trial subjects, healthcare records, or drug toxicities, across many disease areas not least dementia and many forms of rare disease. Data owners/custodians retain full control of their data and only approved data elements (or obfuscated versions thereof) are remotely findable, while remaining on the custodian’s local server. This standards-based system supports anything from a single discovery node through to a fully-decentralized network, in open or private
+    arrangements. Query responses are customizable and can even entail data handoffs, but are typically limited (yes/no, counts, links) to ensure that users discover only the “existence” of sensitive content whilst the full original details remain secure.
+  url: ''
+- number: '14'
+  title: The EPND Federated Data Platform, Supporting IHI Projects and Beyond
+  presenter: Anthony J. Brookes
+  authors: 'Anthony J. Brookes, Pieter Jelle Visser, Phil Scordis, and Niranjan Bose, on behalf of the EPND Consortium
+
+    University of Leicester, Maastricht University, NL, UCB Pharma, UK, Gates Ventures, USA'
+  abstract: The European Platform for Neurodegenerative Diseases (EPND - https://epnd.org) is a public-private partnership funded by the EU’s Innovative Medicines Initiative and EU Pharma companies in partnership with Gates Ventures. Launched in November 2021, EPND has built a collaborative data platform to enable efficient and secure cataloguing, harmonisation, discovery, request, sharing, access and collaboration around datasets and sample collections. The platform is based on international standards (e.g., DCAT, DUC/CCE, Beacon-2) and leverages the AD Workbench as well as existing European research infrastructures to accelerate the discovery of biomarkers, new diagnostics and treatments for neurodegenerative diseases. The complete infrastructure is now available for adoption by others, is easily customizable to serve other domains, and will be supported by a dedicated non-profit entity. The technology has already been adopted by other IHI projects (AD-RIDDLE and ACCESS-AD) and large USA
+    funders, as well as being included in several other funding bids that are now pending. New IHI funding Calls also explicitly identify it as a valuable component to be considered by research consortia.
+  url: ''
+- number: '15'
+  title: Collaborative OPen Omics (COPO) - Facilitating Metadata Interoperability with Standards, Formats and APIs
+  presenter: Aaliyah Providence
+  authors: 'Aaliyah Providence, Debby Ku, Felix Shaw
+
+    Earlham Institute'
+  abstract: The Collaborative OPen Omics (COPO) platform is a data and metadata broker for researchers seeking to describe and share a wide range of research objects - including genomic reads, assemblies, sequence annotations, samples and images—using standardised metadata. By enabling users to submit metadata through well-defined spreadsheets and web forms, COPO facilitates the publication of this data to public repositories such as the European Nucleotide Archive (ENA) and the National Centre for Biotechnology Information (NCBI). COPO’s integration of community-derived schemas and vocabularies ensures that data is Findable, Accessible, Interoperable, and Reusable (FAIR).COPO can validate and convert submitted metadata into various standards, making it accessible through its Application Programming Interface (API). This process allows for seamless mapping of metadata from one standard, such as Tree of Life (ToL), to other recognised standards like Darwin Core (DwC) and Minimum Information
+    about any (x) Sequence (MIxS). Researchers can retrieve this metadata in structured formats such as Research Object Crate (RO-Crate), JavaScript Object Notation (JSON) or Comma-Separated Values (CSV), enhancing data discoverability and reuse.Our poster illustrates how COPO supports interoperability across different systems by brokering and sharing metadata, while also ensuring the exclusion of sensitive data such as ORCiD identifiers and email addresses. By empowering researchers to securely submit and manage their data in compliance with recognised standards, COPO fosters open science and advances research in the life sciences.
+  url: ''
+- number: '16'
+  title: 'PHI-base 5: A new gene-centric web portal for the Pathogen-Host Interactions database to explore fungal virulence genes and 1st host targets'
+  presenter: Hsin-Yu Chang
+  authors: 'Hsin-Yu Chang, Martin Urban, James Seager, Alayne Cuzick and Kim Hammond-Kosack
+
+    Rothamsted Research'
+  abstract: PHI-base is a multispecies gene-to-phenotype database that contains curated information from peer-reviewed publications on pathogen–host interactions and first host targets. Freely accessible at www.phi-base.org and phi5.phi-base.org, PHI-base provides FAIR-compliant data to support experimental and computational research. The database records phenotypic effects in hosts and in vitro when specific pathogen genes are deleted or mutated.Curated data types include phenotypes, protein functions, chemical resistance, and host targets. Expert biocurators and community contributors use PHI-Canto (canto.phi-base.org) or bulk-upload tools to add new information. The latest release, PHI-base 5 (May 2025), includes more than 4,700 publications, covering ~275 pathogens and ~220 hosts, and documenting over 28,000 interactions involving 8,600 genes.PHI-base 5 introduces a gene-centric interface that consolidates all information for a given gene onto a single page, facilitating comparison and
+    usability. It integrates phenotype ontologies such as PHIPO and GO, and connects with external resources including Ensembl, FungiDB, and UniProt.Applications of PHI-base include accelerating discovery, annotating RNA-seq datasets and new genomes/pangenomes, generating graphical knowledge networks, and identifying potential intervention targets.
+  url: ''
+- number: '17'
+  title: 'KnetMiner Graph Chat: A Natural Language Interface for Plant Gene Discovery'
+  presenter: Arne De Klerk
+  authors: 'Arne De Klerk, Keywan Hassani-Pak, Marco Brandizi, Mykola Pylypchuk, Anastasiia Savchyn, Linda Mershed, Dieu Hoa Ha
+
+    Rothamsted Research, Knetminer, University College London'
+  abstract: KnetMiner is a platform that uses knowledge graphs (KGs) to help plant scientists and breeders identify gene targets for precision breeding. However, the process of manually navigating complicated genomic and multi-omic KGs can be slow and inefficient. This increases the time required for effective hypothesis generation.Graph Chat, an AI-powered chatbot, is being developed to address these shortcomings by enabling users to explore biological networks using natural language. It connects directly to KnetMiner’s proprietary KGs, allowing users to ask complex genetic questions and receive direct, verifiable answers that are grounded in referenced information. Another key part of the innovation is the Graph Summariser, which converts complex, multi-hop gene-evidence associations into clear, human-readable summaries in near real-time. We are merging advanced AI with bioinformatics in a user-centric platform and believe Graph Chat will empower users to move from question to evidence-backed
+    answers in record time, accelerating discovery and innovation in plant science.
+  url: ''
+- number: '18'
+  title: 'Jalview and The Dundee Resource: Web services and interactive tools for Sequence Analysis and Structure Prediction'
+  presenter: Jim Procter
+  authors: 'Jim Procter, Stuart MacGowan, Ben Soares, Renia Coreya, Khadija Jabeen, James Abbott, Geoff Barton
+
+    University of Dundee'
+  abstract: 'Jalview and the Dundee Resource for Sequence Analysis and Structure Prediction (DRSASP) are ELIXIR-UK node resources developed in the Barton Group at the University of Dundee, supported by grants from The Wellcome Trust and UKRI-BBSRC.  Jalview is widely used in teaching and research and cited over 1000 times a year. It is also a recognized interoperability resource by ELIXIR and ELIXIR-UK. In addition to built-in support for 3D molecular graphics linked to alignments and phylogenetic trees, Jalview interoperates with Pymol and UCSF Chimera/X and provides easy access to databases and webservices provided by DRSASP, and EMBL-EBI.DRSASP is an ELIXIR-UK resource that provides a range of web based tools for biologists and bioinformaticians. In addition to the JPred4 protein secondary structure prediction server, DRSASP also provides the Slivka and JABAWS web services systems that are accessible from Jalview. The most recently published DRSASP service is LIGSYS-web (Utgés et al.
+    2025), which provides an interactive platform for exploration and analysis of protein ligand binding sites. For more information please see:www.jalview.org
+
+
+    www.compbio.dundee.ac.uk/drsasp.html
+
+
+    www.compbio.dundee.ac.uk/slivka
+
+
+    www.compbio.dundee.ac.uk/ligysis/
+
+
+    Javier S Utgés, Stuart A MacGowan, Geoffrey J Barton, LIGYSIS-web: a resource for the analysis of protein-ligand binding sites, Nucleic Acids Research, Volume 53, Issue W1, 7 July 2025, Pages W351–W360, https://doi.org/10.1093/nar/gkaf411'
+  url: ''
+- number: '19'
+  title: The Research Software Quality Kit (RSQKit)
+  presenter: Shoaib Sufi
+  authors: 'Shoaib Sufi
+
+    University of Manchester'
+  abstract: Discover the RSQKit (https://everse.software/RSQKit/) – your gateway to elevating research software quality. It offers actionable guidance, connects you to top-tier training and tools, and delivers a tailored framework for research software. Powered by insights from the Science Clusters (https://science-clusters.eu/) – including ELIXIR as part of the Life Science Research Infrastructure, Research Software Engineers, and other key contributors. Explore the rich resources and uncover exciting ways to get involved and recognised in this vibrant, community-driven initiative.
+  url: ''
+- number: '20'
+  title: The 10-year evolution of Bioschemas to immortality
+  presenter: Nick Juty
+  authors: 'Nick Juty, Phil Reed, Helena Schnitzer
+
+    The University of Manchester, Forschungszentrum Julich GmbH'
+  abstract: Bioschemas.org defines domain-specific metadata schemas based on schema.org extensions, which expose key metadata properties from resource records. This provides a lightweight and easily adoptable means to incorporate key metadata on web records, and a mechanism to link to domain-specific ontology/vocabulary terms. As an established community effort focused on improving the FAIRness of resources in the Life Sciences, we now aim to extend the impact of Bioschemas beyond improvements to ‘findability’.Bioschemas has been used to aggregate data in a distributed environment through federation, using metadata Bioschemas markup. More recently, we are leveraging Bioschemas deployments on resource websites, harvesting directly to populate SPARQL endpoints, subsequently creating queryable knowledge graphs.An improved Bioschemas validation process will assess the ‘FAIR’ level of the user’s web records and suggest the most appropriate Bioschemas profile based on similarity to those in the
+    Bioschemas registry.Our learnings in operating this community will be extended into non-’bio’ domains wishing to more easily incorporate ontologies and metadata in their web-based records. To that end, we have a sister site dedicated to hosting the many domain-agnostic types/profiles that have already emerged from our work (so far 7 profiles aligned to digital objects in research, e.g., workflows, datasets, training materials): https://schemas.science/. Through this infrastructure we will develop a sustainable, cross-institutional collaborative space for long-term and wide ranging impact, supporting our existing community engagement with global AI, ML, and Training communities, and others in the future.
+  url: ''
+- number: '21'
+  title: 'The WorkflowHub: A FAIR Registry for computational workflows'
+  presenter: Finn Bacall
+  authors: 'Finn Bacall, Stian Soiland-Reyes, Stuart Owen, Nick Juty, Johan Gustafsson, Frederik Coppens, and Carole Goble
+
+    The University of Manchester, Australian BioCommons, University of Melbourne, VIB-UGent Center for Plant Systems Biology, Belgium'
+  abstract: 'WorkflowHub is a free, open-source registry built to support the sharing and discovery of computational workflows, standard operating procedures, and their associated research assets. It boosts collaboration and scientific transparency by making workflows easier to co-create, discover , cite, and share - helping research become more reproducible and aligned with FAIR (Findable, Accessible, Interoperable, Reusable) data principles.Supporting widely adopted standards such as the Common Workflow Language, RO-Crate, Bioschemas, FAIR Signposting, and GA4GH’s TRS API, WorkflowHub integrates smoothly with other platforms and tools. Its new RO-Crate submission API allows research communities to programmatically create and update workflow entries, streamlining catalog maintenance.WorkflowHub connects with external services to enhance metadata. For example, it integrates with BBMRI-ERIC’s LifeMonitor to assess workflow health and availability. It can alsobe  used to connect workflows
+    with the software they depend upon, for instance the ELIXIR (Life Science community) tools catalogue: bio.tools.,The platform is agnostic of workflow submission language and format, and is intended to span research domains; it currently hosts over 817 workflows in 35 formats, with more than 300 teams contributing across disciplines like life sciences, health, chemistry, biodiversity, climate science, and astronomy. Users can register ‘draft’ workflows  to co-develop through r team collaboration, which may itself be cross-institutional. Finalised workflows can be assigned (free) DOIs, with versioning, enabling proper citation.WorkflowHub  serves a truly international community, and is coordinated by ELIXIR in partnership with the Australian BioCommons. tIts development is shaped by its users  through regular community events, and through biweekly WorkflowHub Club calls.'
+  url: ''
+- number: '22'
+  title: 'FAIRDOM-SEEK: Platform for FAIR data and research asset management'
+  presenter: Munazah Andrabi
+  authors: Munazah Andrabi, Stuart Owen, Finn Bacall, Phil Reed, Xiaoming Hu, Ulrike Wittig, Maja Rey, Martin Golebiewski, Flora D’Anna, Kevin De Pelseneer, Jacky Snoep4, Wolfgang Müller2, Carole Goble1
+  abstract: '(1)The University of Manchester, (2) Heidelberg Institute for Theoretical Studies, Germany, (3) VIB Data Core, Belgium, (4) Stellenbosch University, South Africa
+
+
+    As research becomes more data-driven, collaborative, and interdisciplinary, the need for structured, accessible, and well-curated data outputs with rich, standardized metadata is critical to ensure data is discoverable and reusable beyond its original context. FAIRDOM-SEEK platform addresses these challenges by providing a customizable, open-source, web-based catalogue designed to support FAIR (Findable, Accessible, Interoperable, Reusable) data and asset management.FAIRDOM-SEEK enables scientists to organize, document, share, and publish research data using the Investigation, Study, Assay (ISA) framework, which structures experiments and related assets such as samples, protocols. Key features include robust metadata and sample management, version control, linking to external repositories, and integration with modeling tools. Controlled sharing and DOI creation further enhance collaboration and long-term accessibility.The platform supports the creation of dedicated Project Hubs, which
+    are customised local instances deployed for specific projects. These allow tailored use of the platform’s core capabilities, including modified appearance, structure, and content. Notable examples of hubs includeIBISBAHub, WorkflowHub, NFDI4Heath Local DataHub and DataHub. MIT BioMicroCenter hasintegrated the platform to streamline data and sample management for their  ongoing research initiatives. In addition, FAIRDOMHub, the flagship  public instance, serves over 400 national and international projects as both a repository and a knowledge-sharing platform, promoting interdisciplinary collaboration and community engagement. As a core resource for many European organisations (e.g de.NBI,  ELIXIR) and international consortia, FAIRDOMHub, plays a vital role in research data management. In the poster we will present the salient features of FAIRDOM-SEEK and highlighting how it facilitates FAIR Data Management.'
+  url: ''
+- number: '23'
+  title: 'RDMkit: The Research Data Management Toolkit for Life Sciences'
+  presenter: Munazah Andrabi
+  authors: 'Munazah Andrabi, on behalf of the RDMkit editorial team
+
+    The University of Manchester'
+  abstract: 'As the scientific community strives for FAIR (Findable, Accessible, Interoperable, Reusable) data, good research data management (RDM) practices are becoming increasingly crucial for its implementation. We present RDMkit, an open-source, online toolkit for researchers and data stewards, providing RDM guidance and best practices, in line with the FAIR  principles.RDMkit offers comprehensive advice for each stage of the data lifecycle, (including data management planning, collection, storing, sharing, and preserving), as well as tailored guidance specific to individual life science domains, addressing their unique requirements. RDMkit organises its guidelines in six major sections: Data life cycle, Your role, Your domain, Your tasks, Tool assembly, and National resources. RDMkit integrates with other resources and provides links to registries for tools, training materials, standards, and databases, offering deeper knowledge of FAIRification practices. Guided by a community-driven
+    model, RDMkit has contributions from data stewards, researchers, and RDM experts from all areas of life sciences. It is maintained with editorially guided content from over 202 contributors, with content spanning across 132 web pages and referencing over 606 tools and resources explained in the context of data management solutions to real-world problems. RDMkit has gathered high visibility with 45K+ users from across 100 countries since its launch in March 2021, with users from across South America and the African continents as well as the USA and Europe. With our  poster session we aim to  increase awareness of how the RDMkit can help researchers make their data FAIR,  and stay up-to-date in the landscape of RDM.'
+  url: ''
+- number: '24'
+  title: 'RO-Crate: Capturing FAIR research outputs in bioinformatics and beyond'
+  presenter: Eli Chadwick
+  authors: 'Eli Chadwick, Stian Soiland-Reyes, Phil Reed, Claus Weiland, Dag Endresen, Felix Shaw, Timo Mühlhaus, Carole Goble
+
+    The University of Manchester, Leibniz Institute for Biodiversity and Earth System Research, Germany, University of Oslo and Natural History Museum, Oslo, Norway, Earlham Institute, RPTU Kaiserslautern-Landau, Germany'
+  abstract: 'RO-Crate is a mechanism for packaging research outputs with structured metadata, providing machine-readability and reproducibility following the FAIR principles. It enables interlinking methods, data, and outputs with the outcomes of a project or a piece of work, even where distributed across repositories.Researchers can distribute their work as an RO-Crate to ensure their data travels with its metadata, so that key components are correctly tracked, archived, and attributed. Data stewards and infrastructure providers can integrate RO-Crate into the projects and platforms they support, to make it easier for researchers to create and consume RO-Crates without requiring technical expertise.Community-developed extensions called “profiles” allow the creation of tailored  RO-Crates that serve the needs of a particular domain or data format. Current uses of RO-Crate in bioinformatics include:Describing and sharing computational workflows registered with WorkflowHub
+
+
+    Creating FAIR exports of workflow executions from workflow engines and biodiversity digital twin simulations
+
+
+    Enabling an appropriate level of credit and attribution, particularly in currently under-recognised roles (eg. sample gathering, processing, sample distribution)
+
+
+    Capturing plant science experiments as Annotated Research Contexts (ARC), complex objects which include workflows, workflow executions, inputs, and results
+
+
+    Defining metadata conventions for biodiversity genomics
+
+
+    This presentation will outline the RO-Crate project and highlight its most prominent applications within bioinformatics, with the aim of increasing awareness and sparking new conversations and collaborations within the BOSC community.'
+  url: ''
+- number: '25'
+  title: 'mTeSS-X: Scaling the TeSS for federated training portals through Multi-Spacing and Exchange'
+  presenter: Munazah Andrabi
+  authors: 'Munazah Andrabi, Finn Bacall, Phil Reed, Oliver Knodel, Carole Goble
+
+    The University of Manchester, Helmholtz-Zentrum Dresden-Rossendorf'
+  abstract: ELIXIR's open-source Training e-Support System (TeSS) serves the life sciences community as a one-stop-shop for trainers and trainees to access training materials, workshops, webinars, online courses, and events in bioinformatics, data science, and computational biology. The TeSS platform also forms the basis of  independent training instances such as PaNOSC Photon and Neutron training (PaN-Training), Digital Research Skills Australasia (DReSA), Open Science training in the Netherlands (Taxila), Digital Research Alliance of Canada and SciLifeLab training. However, currently these training instances operate independently, preventing any kind of metadata exchange or content sharing between instances. The OSCARS-funded mTeSS-X project builds upon the TeSS platform to address this fragmentation of training resources across scientific domains, institutes, and portals. mTeSS-X will provide a system that allows sharing of nominated content between instances via a widely-used exchange
+    protocol. Additionally, mTeSS-X  introduces the concept of “spaces”, in which communities can have their own separate, self-managed catalogue of training content within a “hub” instance of TeSS, without the resources and expertise required to host and maintain their own TeSS deployment. Selected content can be shared across spaces for the benefit of the wider training community.This two-pronged approach aims to significantly improve findability, accessibility, and reuse of high-quality training resources by creating an interoperable network of training catalogues. Ultimately, training consumers will benefit from a vastly expanded collection of FAIR (Findable, Accessible, Interoperable, and Reusable) educational materials across scientific disciplines. The planned enhancements to TeSS will facilitate the integration of additional research infrastructures and science clusters, fostering a more interconnected training landscape.
+  url: ''
+- number: '26'
+  title: Enhancing Bioinformatics Training Through ELIXIR-GOBLET Train-the-Trainer (TtT) Programme
+  presenter: Patricia M. Palagi
+  authors: 'Patricia M. Palagi, Allegra Via, Lisanna Paladin, Khaled Jumah, Katarzyna Kamieniecka, Krzysztof Poterlowicz
+
+    SIB Swiss Institute of Bioinformatics, Istituto di Biologia e Patologia Molecolari, Italy, EMBL, University of Bradford'
+  abstract: 'The Train-the-Trainer (TtT) programme provides structured courses designed to empower new instructors with essential tools, methodologies, and best practices to optimize learning experiences. The TtT programme not only enhances individual training delivery but also fosters a robust network of trainers through the TtT instructor''s community, ensuring continuous support and the exchange of experiences. To meet the evolving needs of trainers, the TtT programme continues to expand with innovative initiatives. A recent development includes the addition of new training modules:Practical application of training in a digital environment - making use of the EeLP in topical training
+
+
+    Practical use of the ELIXIR Training Lesson template
+
+
+    Training strategies for in person vs online teaching
+
+
+    Developing Effective Learning Paths
+
+
+    Communication skills for trainers, including learning about posture, body language, pace and interaction with the trainees
+
+
+    Furthermore, the programme actively supports and coordinates the TtT community through monthly meetings and mentorship providing a collaborative space for knowledge-sharing and skill enhancement.By continuously refining course content and community engagement, the TtT initiative plays a pivotal role in shaping the future of bioinformatics education, ensuring trainers are well-equipped to deliver high-quality instruction to the next generation of learners.'
+  url: ''
+- number: '27'
+  title: 'The ELIXIR-UK Training Club: Building Skills and Expanding Opportunities'
+  presenter: Katarzyna Kamieniecka
+  authors: 'Katarzyna Kamieniecka, Khaled Jumah, Xènia Pérez Sitjà, Urmi Trivedi, Wendi Bacon, Krzysztof Poterlowicz
+
+    University of Bradford, Earlham Institute, University of Edinburgh, The Open University'
+  abstract: The ELIXIR-UK Training Club is dedicated to enhancing training support across ELIXIR-UK member organisations. Regular meetings provide a platform for assessing and improving training initiatives, fostering a collaborative environment for knowledge exchange and skill development.Currently, the primary audience consists of life science researchers, with a strong focus on early career researchers who benefit directly from the group's outputs. As the Training Club expands, its reach will extend to participants engaged in infrastructure and tool development, broadening the impact of its activities.To further enrich learning experiences, the Training Club hosts monthly webinars and interactive sessions, inviting external experts from diverse fields. These engagements facilitate cross-disciplinary learning and expose participants to cutting-edge advancements in bioinformatics and related disciplines.With continuous improvements and strategic growth, the ELIXIR-UK Training Club is strengthening
+    the UK's training ecosystem, ensuring that researchers and developers alike receive the support they need to excel in their respective fields.
+  url: ''

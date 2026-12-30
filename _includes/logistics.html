@@ -8,10 +8,12 @@
         <dt>When</dt><dd>{{ ev.dates }}</dd>
         <dt>Where</dt><dd>{{ ev.venue.name }}<br>{{ ev.venue.address }}</dd>
       </dl>
+      {%- if ev.logistics or ev.venue.map %}
       <p class="actions">
-        <a class="btn" href="{{ '/' | append: page.event | append: '/logistics/' | relative_url }}">Travel, hotels and reimbursement</a>
-        <a class="btn btn--outline" href="{{ ev.venue.map }}">Open in Maps</a>
+        {%- if ev.logistics %}<a class="btn" href="{{ '/' | append: page.event | append: '/logistics/' | relative_url }}">Travel, hotels and reimbursement</a>{% endif %}
+        {%- if ev.venue.map %}<a class="btn btn--outline" href="{{ ev.venue.map }}">Open in Maps</a>{% endif %}
       </p>
+      {%- endif %}
     </div>
     {%- if ev.illustrations.logistics %}<img class="logistics__art" src="{{ ev.illustrations.logistics }}" alt="">{% endif %}
   </div>

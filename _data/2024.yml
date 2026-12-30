@@ -1,0 +1,270 @@
+# ELIXIR-UK All Hands 2024 – archive. Built from the event page on elixiruknode.org and the
+# report published after the meeting (28 November 2024).
+# REMEMBER: this repo is public.
+
+title: ELIXIR-UK All Hands 2024
+strapline: Two days at the Principality Stadium in Cardiff, celebrating what the community has built together.
+dates: 19–20 November 2024
+city: Cardiff
+funding: ""
+
+registration:
+  url: ""
+  deadline: ""
+  closed_message: ""
+
+stats:
+  - { figure: "70", of: "", label: participants }
+  - { figure: "14", of: "", label: posters }
+
+show_intro: true
+intro:
+  - heading: What the meeting covered
+    body: >-
+      Success stories from long-standing members and first contributions from new ones, a panel on
+      working with Digital Research Infrastructures and sister networks, and an open discussion on
+      how ELIXIR-UK contributes to BioFAIR. Representatives of the Welsh Government, BBSRC and MRC
+      took part.
+  - heading: Hosts
+    body: >-
+      Cardiff University hosted the meeting at the Principality Stadium. Robert Andrews opened it
+      with the Heads of Node, Carole Goble and Neil Hall.
+  - heading: Report
+    body: >-
+      [Read the meeting report](https://elixiruknode.org/news/2024/elixir-uk-all-hands-2024-a-celebration-of-collaboration-and-innovation/).
+
+committees:
+  - name: Organising committee
+    members:
+      - { name: Julie Hayward,          org: Cardiff University }
+      - { name: Korneel Hens,           org: Oxford Brookes University }
+      - { name: Richard Ostler,         org: Rothamsted Research }
+      - { name: Robert Andrews,         org: Cardiff University }
+      - { name: Saskia Lawson-Tovey,    org: University of Manchester }
+      - { name: Valerie Wood,           org: University of Cambridge }
+      - { name: Xènia Pérez Sitjà,      org: Earlham Institute }
+
+illustrations:
+  hero: ""
+  logistics: ""
+  funder_logo: ""
+  photo: /assets/img/photos/2024-group.webp
+  photo_alt: Group photo of participants at the ELIXIR-UK All Hands 2024 in Cardiff
+  photo_caption: The ELIXIR-UK All Hands 2024 at the Principality Stadium, Cardiff
+
+venue:
+  name: Principality Stadium
+  address: Westgate Street, Cardiff CF10 1NS
+  map: ""
+
+live:
+  email: contact@elixiruknode.org
+
+speakers:
+  - { id: carole-goble,             name: Carole Goble,             org: University of Manchester,      photo: "", bio: "" }
+  - { id: emily-jefferson,          name: Emily Jefferson,          org: HDR UK,                        photo: "", bio: "" }
+  - { id: emma-karoune,             name: Emma Karoune,             org: The Alan Turing Institute,     photo: "", bio: "" }
+  - { id: gerry-reilly,             name: Gerry Reilly,             org: BioFAIR,                       photo: "", bio: "" }
+  - { id: ian-perry,                name: Ian Perry,                org: Swansea University,            photo: "", bio: "" }
+  - { id: jamie-harrison,           name: Jamie Harrison,           org: University of Exeter,          photo: "", bio: "" }
+  - { id: kenneth-ho,               name: Kenneth Ho,               org: Euro-BioImaging UK Node,       photo: "", bio: "" }
+  - { id: korneel-hens,             name: Korneel Hens,             org: Oxford Brookes University,     photo: "", bio: "" }
+  - { id: lucia-marucci,            name: Lucia Marucci,            org: AIBIO-UK,                      photo: "", bio: "" }
+  - { id: neil-hall,                name: Neil Hall,                org: Earlham Institute,             photo: "", bio: "" }
+  - { id: nicos-angelopoulos,       name: Nicos Angelopoulos,       org: The Pirbright Institute,       photo: "", bio: "" }
+  - { id: peter-harrison,           name: Peter Harrison,           org: HDR UK,                        photo: "", bio: "" }
+  - { id: robert-andrews,           name: Robert Andrews,           org: Cardiff University,            photo: "", bio: "" }
+  - { id: saskia-lawson-tovey,      name: Saskia Lawson-Tovey,      org: University of Manchester,      photo: "", bio: "" }
+  - { id: simon-thompson,           name: Simon Thompson,           org: Swansea University,            photo: "", bio: "" }
+  - { id: susanna-assunta-sansone,  name: Susanna-Assunta Sansone,  org: University of Oxford,          photo: "", bio: "" }
+  - { id: todd-fallesen,            name: Todd Fallesen,            org: Euro-BioImaging UK Node,       photo: "", bio: "" }
+  - { id: tony-pridmore,            name: Tony Pridmore,            org: University of Nottingham and PhenomUK, photo: "", bio: "" }
+  - { id: wendi-bacon,              name: Wendi Bacon,              org: The Open University,           photo: "", bio: "" }
+  - { id: xenia-perez-sitja,        name: Xènia Pérez Sitjà,        org: Earlham Institute,             photo: "", bio: "" }
+  - { id: yo-yehudi,                name: Yo Yehudi,                org: Open Life Sciences,            photo: "", bio: "" }
+
+days:
+  - date: "2024-11-19"
+    sessions:
+      - start: "09:30"
+        end: "10:00"
+        kind: break
+        title: Registration
+
+      - start: "10:00"
+        end: "10:45"
+        kind: session
+        number: 1
+        title: Welcome and introduction
+        format: Talks
+        description: >-
+          An introduction from our hosts, and a year in review and a glimpse into the future with the
+          Heads of Node.
+        people:
+          - { id: robert-andrews }
+          - { id: carole-goble }
+          - { id: neil-hall }
+        slides: ""
+
+      - start: "10:45"
+        end: "11:15"
+        kind: break
+        title: Coffee break
+
+      - start: "11:15"
+        end: "13:00"
+        kind: session
+        number: 2
+        title: Celebrating successes and searching for new ones with ELIXIR-UK
+        format: Lightning talks
+        description: >-
+          Long-standing members on how they became involved, what they gained and the partnerships
+          they formed – and the new areas of research our latest members bring.
+        chair: { id: neil-hall }
+        people:
+          - { id: saskia-lawson-tovey }
+          - { id: emma-karoune }
+          - { id: wendi-bacon }
+          - { id: yo-yehudi }
+          - { id: nicos-angelopoulos }
+          - { id: simon-thompson }
+          - { id: ian-perry }
+          - { id: peter-harrison }
+          - { id: emily-jefferson }
+          - { id: jamie-harrison }
+        slides: ""
+
+      - start: "13:00"
+        end: "14:30"
+        kind: break
+        title: Lunch
+
+      - start: "14:30"
+        end: "15:30"
+        kind: session
+        number: 3
+        title: "DRIs and sister networks: how can ELIXIR-UK work with them?"
+        format: Flash talks and panel
+        description: >-
+          Where ELIXIR-UK and key Digital Research Infrastructures and sister networks share expertise
+          and goals, and where new partnerships could start.
+        chair: { id: susanna-assunta-sansone }
+        people:
+          - { id: kenneth-ho }
+          - { id: todd-fallesen }
+          - { id: lucia-marucci }
+          - { id: tony-pridmore }
+        slides: ""
+
+      - start: "15:30"
+        end: "16:00"
+        kind: break
+        title: Coffee break
+
+      - start: "16:00"
+        end: "17:45"
+        kind: session
+        number: 4
+        title: Collaboration strategies – round tables with the session three speakers
+        format: Round tables
+        description: >-
+          Open round tables on collaboration strategies and on the challenges, limits and successes of
+          applying AI to the life sciences, digital twinning, bioimage data and plant phenomics.
+        chair: { id: korneel-hens }
+        people:
+          - { id: xenia-perez-sitja, role: Co-chair }
+        slides: ""
+
+      - start: "17:45"
+        end: "18:30"
+        kind: session
+        title: Posters
+        format: Poster session
+        topics:
+          - 3 years of ELIXIR-UK Fellowship
+          - "BioFAIR: fostering open collaboration between BioFAIR UK and European life science communities"
+          - TeSS – a portal for training resources in ELIXIR and beyond
+          - "RDMkit: a key resource for FAIR data management"
+          - RDM, FAIR and data sharing practices and perceptions of people who work with sensitive health data
+          - "ShareYourCloning: a web application to FAIRify cloning documentation"
+          - Collaborative OPen Omics (COPO) – facilitating metadata interoperability with standards, formats and APIs
+          - WorkflowHub
+          - RO-Crate – package your research outputs with their metadata
+          - Research Software Quality Kit – RSQKit
+          - Implementing an electronic research notebook in an agricultural research institute
+          - "FarmOS: an online platform for farm management and research data"
+          - "BIOMEDASA: driving innovation in biomedical data science through collaboration"
+          - Identifying genetic factors predisposing individuals to fungal disease
+        slides: ""
+
+      - start: "18:30"
+        end: "19:00"
+        kind: social
+        title: Stadium tour and group photo
+        highlight: Group photo
+
+      - start: "19:00"
+        end: ""
+        kind: social
+        title: Dinner
+        note: At the venue
+
+  - date: "2024-11-20"
+    sessions:
+      - start: "09:00"
+        end: "09:30"
+        kind: break
+        title: Arrival
+        note: Tea, coffee and muffins
+
+      - start: "09:30"
+        end: "10:40"
+        kind: session
+        number: 5
+        title: How ELIXIR-UK contributes to BioFAIR
+        format: Update and open discussion
+        description: >-
+          How ELIXIR-UK aligns with BioFAIR's mission to simplify and amplify access to infrastructure
+          for life sciences researchers.
+        chair: { id: carole-goble }
+        people:
+          - { id: gerry-reilly }
+        slides: ""
+
+      - start: "10:40"
+        end: "11:00"
+        kind: break
+        title: Break
+
+      - start: "11:00"
+        end: "12:30"
+        kind: session
+        number: 6
+        title: "World Café: what opportunities inspire me, and what should we change?"
+        format: World Café
+        description: >-
+          Reflecting on the meeting to find where to get more involved and to brainstorm new
+          initiatives. Any participant could start their own table.
+        chair: { id: xenia-perez-sitja }
+        slides: ""
+
+      - start: "12:30"
+        end: "12:45"
+        kind: session
+        title: Closing remarks
+        description: The Joint Heads of Node closed the meeting.
+        people:
+          - { id: carole-goble }
+          - { id: neil-hall }
+        slides: ""
+
+      - start: "12:45"
+        end: "14:00"
+        kind: break
+        title: Lunch and networking
+
+      - start: "14:00"
+        end: "18:00"
+        kind: colocated
+        title: Scientific and Industry Advisory Board annual meeting
+        note: For the SIAB and Management Committee only

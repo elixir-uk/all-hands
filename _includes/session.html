@@ -10,7 +10,7 @@
     {%- elsif s.kind == 'colocated' %}<span class="flag flag--blue slot__flag">Co-located{% if s.format %}<span class="slot__type">{{ s.format }}</span>{% endif %}</span>{% endif %}
   {%- endif %}
   <div class="slot__grid">
-    <p class="slot__time">{{ s.start }}<span class="slot__sep">–</span><span class="slot__end">{{ s.end }}</span></p>
+    <p class="slot__time">{{ s.start }}{% if s.end and s.end != "" %}<span class="slot__sep">–</span><span class="slot__end">{{ s.end }}</span>{% endif %}</p>
     <div class="slot__body">
       <h3 class="slot__title">{{ s.title }}</h3>
       {%- if s.note %}<p class="slot__note">{{ s.note }}</p>{% endif %}

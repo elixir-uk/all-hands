@@ -6,7 +6,7 @@ layout: default
 {% include hero.html title="Posters" kicker=ev.title compact=true %}
 
 <main class="wrap">
-  <p class="posters__lede">{{ posters.size }} posters from across the community, on boards in the Events Space for the poster session on {{ ev.days.first.date | date: "%A %-d %B" }}. Numbers match the boards.</p>
+  <p class="posters__lede">{{ posters.size }} posters from across the community, for the poster session on {{ ev.days.first.date | date: "%A %-d %B" }}.{% if ev.posters_note %} {{ ev.posters_note }}{% endif %}</p>
 
   <div class="posters">
   {%- for p in posters %}

@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- assign ev = site.data[page.event] %}
   {%- assign base = '/' | append: page.event | append: '/' | relative_url %}
+  {%- comment -%} The menu links only to the pages this year has – past years may have just the programme and speakers {%- endcomment -%}
+  {%- assign year_pages = site.pages | where: "event", page.event %}
+  {%- assign has = year_pages | map: "section" | join: " " %}
   <title>{% if page.title %}{{ page.title }} – {% endif %}{{ ev.title | default: site.title }}</title>
   <meta name="description" content="{{ ev.strapline | default: site.description }}">
   {%- if page.noindex %}
@@ -27,10 +30,18 @@
         <a href="{{ base }}">Full programme</a>
         {%- else %}
         <a href="{{ base }}#programme"{% if page.section == 'programme' %} aria-current="page"{% endif %}>Programme</a>
+        {%- if has contains 'speakers' %}
         <a href="{{ base }}speakers/"{% if page.section == 'speakers' %} aria-current="page"{% endif %}>Speakers</a>
+        {%- endif %}
+        {%- if has contains 'posters' %}
         <a href="{{ base }}posters/"{% if page.section == 'posters' %} aria-current="page"{% endif %}>Posters</a>
+        {%- endif %}
+        {%- if has contains 'interactive' %}
         <a href="{{ base }}interactive/"{% if page.section == 'interactive' %} aria-current="page"{% endif %}>Interactive</a>
+        {%- endif %}
+        {%- if has contains 'logistics' %}
         <a href="{{ base }}logistics/"{% if page.section == 'logistics' %} aria-current="page"{% endif %}>Logistics</a>
+        {%- endif %}
         {% include register.html compact=true class="reg--nav" %}
         {%- endif %}
       </nav>
@@ -45,8 +56,13 @@
         {% include logo.svg %}
         {%- if ev.illustrations.funder_logo %}<img src="{{ ev.illustrations.funder_logo }}" alt="BBSRC" class="footer__funder">{% endif %}
       </div>
-      <p>{{ ev.funding }}</p>
-      <p><a href="https://elixiruknode.org">elixiruknode.org</a> · <a href="mailto:{{ ev.live.email }}">{{ ev.live.email }}</a></p>
+      {%- if ev.funding %}<p>{{ ev.funding }}</p>{% endif %}
+      {%- capture years %}{% for d in site.data %}{% assign k = d[0] | append: "" %}{% if k.size == 4 and k contains "20" %}{{ k }} {% endif %}{% endfor %}{% endcapture %}
+      {%- assign years = years | strip | split: " " | sort %}
+      {%- if years.size > 1 %}
+      <p class="footer__years">All Hands {% for y in years %}{% if forloop.index > 1 %} · {% endif %}{% if y == page.event %}<strong>{{ y }}</strong>{% else %}<a href="{{ '/' | append: y | append: '/' | relative_url }}">{{ y }}</a>{% endif %}{% endfor %}</p>
+      {%- endif %}
+      <p><a href="https://elixiruknode.org">elixiruknode.org</a> · <a href="mailto:{{ ev.live.email | default: 'contact@elixiruknode.org' }}">{{ ev.live.email | default: 'contact@elixiruknode.org' }}</a></p>
     </div>
   </footer>
   <script src="{{ '/assets/js/registration.js' | relative_url }}"></script>
