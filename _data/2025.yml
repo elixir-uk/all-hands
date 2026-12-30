@@ -111,7 +111,7 @@ days:
           followed by our hosts, who put research and innovation in Exeter in the spotlight.
         people:
           - { ids: [carole-goble, neil-hall], topic: A year in review and a glimpse into the future with our Heads of Node }
-          - { ids: [david-studholme, jamie-harrison], topic: An introduction from our hosts }
+          - { ids: [david-studholme, jamie-harrison, craig-willis], topic: An introduction from our hosts }
           - { id: kate-bailey, topic: "The Ethical Data Initiative – putting values at the heart of data" }
           - { ids: [craig-willis, katie-finch], topic: Showcasing the work of the Data Analytics team at Exeter }
         slides: ""
